@@ -38,7 +38,7 @@ I enjoy understanding how things work under the hood and turning technical ideas
 
 ---
 
-## ⭐ Most Starred Repositories
+## ⭐ Featured Repositories
 
 <p align="center">
   <a href="https://github.com/Mayur710/nids-app">
@@ -97,7 +97,7 @@ I enjoy understanding how things work under the hood and turning technical ideas
 ### ⚙️ Tools & Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 </p>
 
 <p align="left">
@@ -108,23 +108,10 @@ I enjoy understanding how things work under the hood and turning technical ideas
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mayur710&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayur710&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mayur710&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mayur710&theme=tokyo-night&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mayur710&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
 </p>
 
 ---
