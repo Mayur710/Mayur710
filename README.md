@@ -108,14 +108,6 @@ I enjoy understanding how things work under the hood and turning technical ideas
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mayur710&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-</p>
-
----
-
 ## 🌱 Currently Exploring
 
 - Advanced Agentic AI architectures
